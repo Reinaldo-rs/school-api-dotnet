@@ -9,5 +9,5 @@ public class SchoolClass
     public string Description { get; set; }
     public int CourseId { get; set; }
     public ICollection<Enrollment> Enrollments { get; set; }
-    public Course Courses { get; set; }
+    public Course Course { get; set; }
 }
