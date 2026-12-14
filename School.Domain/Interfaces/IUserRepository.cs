@@ -1,6 +1,7 @@
 using System;
+using School.Domain.Entities;
 
-namespace School.Domain.Entities;
+namespace School.Domain.Interfaces;
 
 public interface IUserRepository
 {

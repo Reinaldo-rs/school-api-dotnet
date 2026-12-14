@@ -14,16 +14,14 @@ namespace School.Infra.Data.EntitiesConfiguration
             builder.HasKey(u => u.Id);
             builder.Property(u => u.Name)
                 .IsRequired()
-                .HasMaxLength(100);
+                .HasMaxLength(250);
             builder.Property(u => u.Email)
                 .IsRequired()
-                .HasMaxLength(100);
+                .HasMaxLength(200);
             builder.Property(u => u.PasswordHash)
-                .IsRequired()
-                .HasMaxLength(100);
+                .IsRequired();
             builder.Property(u => u.PasswordSalt)
-                .IsRequired()
-                .HasMaxLength(100);
+                .IsRequired();
             builder.Property(u => u.Perfil)
                 .IsRequired()
                 .HasMaxLength(50);

@@ -1,5 +1,6 @@
 using System;
 using School.Domain.Entities;
+using School.Domain.Interfaces;
 
 namespace School.Infra.Data.Repositories;
 

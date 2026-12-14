@@ -14,7 +14,7 @@ namespace School.Infra.Data.EntitiesConfiguration
             builder.HasKey(c => c.Id);
             builder.Property(c => c.Name)
                 .IsRequired()
-                .HasMaxLength(100);
+                .HasMaxLength(50);
             builder.Property(c => c.Description)
                 .HasMaxLength(150);
         }

@@ -16,12 +16,11 @@ namespace School.Infra.Data.EntitiesConfiguration
                 .IsRequired();
             builder.Property(b => b.ScoreValue)
                 .IsRequired();
-            builder.Property(b => b.Approved)
-                .IsRequired();
 
             builder.HasOne(b => b.Enrollment)
                 .WithMany(b => b.Scores)
-                .HasForeignKey(b => b.EnrollmentId);
+                .HasForeignKey(b => b.EnrollmentId)
+                .OnDelete(DeleteBehavior.NoAction);
         }
     }
 }
