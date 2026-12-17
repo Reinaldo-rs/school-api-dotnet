@@ -31,7 +31,7 @@ Um dos objetivos deste projeto é realizar todo o processo de desenvolvimento ut
 A solução está sendo organizada em projetos separados, buscando manter responsabilidades bem definidas.
 
 ```text
-ApplicationC#-00/
+school-api-dotnet/
 │
 ├── School.API/
 │
@@ -43,7 +43,7 @@ ApplicationC#-00/
 │
 ├── School.Infra.Ioc/
 │
-└── ApplicationC#-00.slnx
+└── School.slnx
 ```
 
 ### Responsabilidade dos projetos
@@ -68,12 +68,12 @@ ApplicationC#-00/
 
 **1. Clonar o repositório:**
 ```bash
-git clone https://github.com/SEU-USUARIO/ApplicationC--00.git
+git clone https://github.com/Reinaldo-rs/school-api-dotnet.git
 ```
 
 **2. Entrar na pasta:**
 ```bash
-cd ApplicationC--00
+cd school-api-dotnet
 ```
 
 **3. Restaurar dependências:**
